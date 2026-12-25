@@ -105,3 +105,9 @@ Based on the high risk score (**8/10**) and compliance gaps identified above, th
 5. **Deploy Detection & Recovery Controls:** Install an **intrusion detection system (IDS)**, create **backups** of critical data, and establish formal **disaster recovery plans**.
 
 6. **Formalize Legacy System Maintenance:** Establish a regular schedule and clear intervention procedures for **manual monitoring, maintenance, and intervention** of legacy systems.
+
+
+
+## Supporting Artifacts
+- [Completed Controls and Compliance Checklist](./controls-and-compliance-checklist.pdf)
+- [Risk Assessment Notes](./risk-assessment-notes.md)
